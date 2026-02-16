@@ -1,0 +1,20 @@
+# Core Framework & Server
+fastapi==0.129.0
+uvicorn==0.40.0
+mcp[cli]==1.26.0
+
+# HTTP & Networking
+requests~=2.32.4
+httpx==0.28.1
+
+# Security & Auth
+cryptography==46.0.5
+pyjwt==2.11.0
+python-dotenv==1.2.1
+
+# Asgardeo Identity & AI SDKs
+# Note: These appear to be the new 2025/2026 SDKs for Agentic AI & MCP support.
+asgardeo
+asgardeo_ai
+pydantic-settings
+pydantic
